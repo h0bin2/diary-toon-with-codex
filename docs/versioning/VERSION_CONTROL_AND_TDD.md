@@ -99,6 +99,9 @@ Required fields:
 - tests result
 - pushed status
 
+Operational note:
+- Because commit hash is created after commit, log the previous commit hash in the next commit cycle.
+
 ## 7. Push gate checklist
 Before push, confirm all checks below.
 
